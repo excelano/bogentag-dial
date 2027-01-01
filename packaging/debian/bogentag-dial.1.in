@@ -54,6 +54,12 @@ open on this dial.
 With
 .BR \-\-demo ,
 read the dial at this precision.
+.TP
+.B \-h ", " \-\-help
+Print a summary and open no window.
+.TP
+.B \-V ", " \-\-version
+Print the version and open no window.
 .SH FILES
 .TP
 .I ~/.config/bogentag\-dial/settings.json

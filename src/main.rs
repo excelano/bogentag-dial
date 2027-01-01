@@ -6,6 +6,7 @@
 
 mod app;
 mod civil;
+mod command_line;
 mod day;
 mod demo;
 mod dial;
@@ -89,6 +90,7 @@ fn visuals() -> Visuals {
 }
 
 fn main() -> eframe::Result {
+    command_line::answer();
     #[cfg(target_os = "linux")]
     settings::adopt_former_profile();
     let demo = demo();
